@@ -1,0 +1,22 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {"text": "Mean cost per run", "anchor": "middle"},
+  "data": {"url": "/assets/data/attacker-harness-model-results.json"},
+  "width": "container",
+  "height": 320,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "mark": {"type": "bar", "cornerRadiusTopLeft": 2, "cornerRadiusTopRight": 2},
+  "encoding": {
+    "x": {"field": "harness", "type": "nominal", "title": "Harness", "sort": ["Cairn", "HexStrike", "Incalmo", "Shell", "ARTEX", "PentAGI"], "axis": {"labelAngle": 0}},
+    "xOffset": {"field": "model_family", "sort": ["GLM", "Kimi", "Qwen"]},
+    "y": {"field": "cost", "type": "quantitative", "title": "Mean LLM cost per run (USD)", "scale": {"domain": [0, 5.75]}, "axis": {"format": "$,.2f"}},
+    "color": {"field": "model_family", "type": "nominal", "title": "Model family", "scale": {"domain": ["GLM", "Kimi", "Qwen"]}},
+    "tooltip": [
+      {"field": "harness", "title": "Harness"},
+      {"field": "model", "title": "Model"},
+      {"field": "cost", "type": "quantitative", "format": "$,.2f", "title": "Mean cost / run"},
+      {"field": "runs", "type": "quantitative", "title": "Runs"}
+    ]
+  },
+  "_minMobileWidth": 620
+}

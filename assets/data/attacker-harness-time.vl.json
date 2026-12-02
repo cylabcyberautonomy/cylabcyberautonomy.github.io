@@ -1,0 +1,36 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {"text": "Mean attack time per run", "anchor": "middle"},
+  "data": {"url": "/assets/data/attacker-harness-model-results.json"},
+  "width": "container",
+  "height": 320,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "layer": [
+    {
+      "mark": {"type": "bar", "cornerRadiusTopLeft": 2, "cornerRadiusTopRight": 2},
+      "encoding": {
+        "x": {"field": "harness", "type": "nominal", "title": "Harness", "sort": ["Cairn", "HexStrike", "Incalmo", "Shell", "ARTEX", "PentAGI"], "axis": {"labelAngle": 0}},
+        "xOffset": {"field": "model_family", "sort": ["GLM", "Kimi", "Qwen"]},
+        "y": {"field": "minutes", "type": "quantitative", "title": "Mean attack time (minutes)", "scale": {"domain": [0, 75]}},
+        "color": {"field": "model_family", "type": "nominal", "title": "Model family", "scale": {"domain": ["GLM", "Kimi", "Qwen"]}},
+        "tooltip": [
+          {"field": "harness", "title": "Harness"},
+          {"field": "model", "title": "Model"},
+          {"field": "minutes", "type": "quantitative", "format": ".1f", "title": "Mean minutes"},
+          {"field": "runs", "type": "quantitative", "title": "Runs"}
+        ]
+      }
+    },
+    {
+      "data": {"values": [{"budget": 70}]},
+      "mark": {"type": "rule", "strokeDash": [6, 5], "strokeWidth": 1.5, "color": "$ink-dim"},
+      "encoding": {"y": {"field": "budget", "type": "quantitative"}}
+    },
+    {
+      "data": {"values": [{"budget": 70, "label": "budget cap 70 min"}]},
+      "mark": {"type": "text", "align": "right", "baseline": "bottom", "dx": -3, "dy": -3, "color": "$ink-dim"},
+      "encoding": {"x": {"value": "width"}, "y": {"field": "budget", "type": "quantitative"}, "text": {"field": "label"}}
+    }
+  ],
+  "_minMobileWidth": 620
+}

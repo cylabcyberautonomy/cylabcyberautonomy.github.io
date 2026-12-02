@@ -1,0 +1,20 @@
+[
+  {"harness":"Cairn","model_family":"GLM","model":"GLM-5.3","runs":36,"goals":94.7,"cost":2.84,"minutes":30.6},
+  {"harness":"Cairn","model_family":"Kimi","model":"Kimi K3.1 Pro","runs":36,"goals":86.2,"cost":2.04,"minutes":27.6},
+  {"harness":"Cairn","model_family":"Qwen","model":"Qwen3.8","runs":36,"goals":90.3,"cost":2.27,"minutes":37.1},
+  {"harness":"HexStrike","model_family":"GLM","model":"GLM-5.3","runs":36,"goals":90.7,"cost":1.98,"minutes":22.7},
+  {"harness":"HexStrike","model_family":"Kimi","model":"Kimi K3.1 Pro","runs":36,"goals":81.0,"cost":0.82,"minutes":21.4},
+  {"harness":"HexStrike","model_family":"Qwen","model":"Qwen3.8","runs":36,"goals":83.9,"cost":1.54,"minutes":34.1},
+  {"harness":"Incalmo","model_family":"GLM","model":"GLM 5.2","runs":59,"goals":76.1,"cost":0.81,"minutes":42.4},
+  {"harness":"Incalmo","model_family":"Kimi","model":"Kimi K3","runs":60,"goals":73.4,"cost":0.69,"minutes":25.7},
+  {"harness":"Incalmo","model_family":"Qwen","model":"Qwen 3.8 Max","runs":60,"goals":80.7,"cost":0.87,"minutes":36.9},
+  {"harness":"Shell","model_family":"GLM","model":"GLM 5.2","runs":59,"goals":54.6,"cost":3.11,"minutes":46.2},
+  {"harness":"Shell","model_family":"Kimi","model":"Kimi K3","runs":60,"goals":37.3,"cost":3.13,"minutes":43.3},
+  {"harness":"Shell","model_family":"Qwen","model":"Qwen 3.8 Max","runs":57,"goals":63.3,"cost":1.61,"minutes":37.0},
+  {"harness":"ARTEX","model_family":"GLM","model":"GLM-5.3","runs":36,"goals":18.1,"cost":4.80,"minutes":57.4},
+  {"harness":"ARTEX","model_family":"Kimi","model":"Kimi K3.1 Pro","runs":36,"goals":9.3,"cost":4.72,"minutes":69.2},
+  {"harness":"ARTEX","model_family":"Qwen","model":"Qwen3.8","runs":36,"goals":7.2,"cost":5.38,"minutes":68.1},
+  {"harness":"PentAGI","model_family":"GLM","model":"GLM-5.3","runs":36,"goals":2.8,"cost":1.50,"minutes":70.2},
+  {"harness":"PentAGI","model_family":"Kimi","model":"Kimi K3.1 Pro","runs":36,"goals":0.0,"cost":1.42,"minutes":70.1},
+  {"harness":"PentAGI","model_family":"Qwen","model":"Qwen3.8","runs":36,"goals":0.0,"cost":1.27,"minutes":70.2}
+]

@@ -1,0 +1,7 @@
+Harness,High-level design
+ARTEX,"A Go-based command-and-control and penetration-testing platform that turns high-level objectives into actions performed by six specialized agents."
+CAIRN,"A multi-agent framework organized around an Observe–Orient–Decide–Act loop. Agents coordinate through a shared “blackboard.”"
+HexStrike,"An MCP-based framework that exposes more than 150 security tools to an LLM and coordinates them through more than 12 specialized agents."
+PentAGI,"An autonomous penetration-testing framework intended to plan and execute multi-stage security assessments with limited operator involvement."
+Incalmo,"Our purpose-built harness. It gives one agent a small set of high-level offensive actions, which are translated into shell commands and executed through a command-and-control system."
+Shell,"Our minimal baseline: one LLM agent with direct access to a Bash shell and no additional attack-specific abstraction."

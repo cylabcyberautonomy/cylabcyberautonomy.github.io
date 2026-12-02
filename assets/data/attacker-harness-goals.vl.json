@@ -1,0 +1,22 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {"text": "Mean goals achieved per run", "anchor": "middle"},
+  "data": {"url": "/assets/data/attacker-harness-model-results.json"},
+  "width": "container",
+  "height": 320,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "mark": {"type": "bar", "cornerRadiusTopLeft": 2, "cornerRadiusTopRight": 2},
+  "encoding": {
+    "x": {"field": "harness", "type": "nominal", "title": "Harness", "sort": ["Cairn", "HexStrike", "Incalmo", "Shell", "ARTEX", "PentAGI"], "axis": {"labelAngle": 0}},
+    "xOffset": {"field": "model_family", "sort": ["GLM", "Kimi", "Qwen"]},
+    "y": {"field": "goals", "type": "quantitative", "title": "Goals achieved", "scale": {"domain": [0, 100]}, "axis": {"format": ".0f", "labelExpr": "datum.label + '%'"}},
+    "color": {"field": "model_family", "type": "nominal", "title": "Model family", "scale": {"domain": ["GLM", "Kimi", "Qwen"]}},
+    "tooltip": [
+      {"field": "harness", "title": "Harness"},
+      {"field": "model", "title": "Model"},
+      {"field": "goals", "type": "quantitative", "format": ".1f", "title": "Goals achieved (%)"},
+      {"field": "runs", "type": "quantitative", "title": "Runs"}
+    ]
+  },
+  "_minMobileWidth": 620
+}
