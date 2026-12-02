@@ -9,7 +9,7 @@ Threat actors have been reported using offensive agent harnesses such as ARTEX a
 
 ### Offensive agent harnesses used in real-world attacks
 
-Offensive agent harnesses provide the machinery for LLMs to drive cyberattacks. Many also divide the work among specialized agents, maintain shared memory, and orchestrate complex attack workflows.
+**[Agentic offensive frameworks (AOFs)](https://cloudsecurityalliance.org/artifacts/aof)** are autonomous systems that use LLMs to carry out attack campaigns. These frameworks rely on agent harnesses to connect LLMs to tools and manage execution. Many also divide the work among specialized agents, maintain shared memory, and orchestrate complex attack workflows.
 
 These systems were developed largely for penetration testing and red teaming. They are no longer confined to those settings.
 
@@ -17,7 +17,7 @@ Google Threat Intelligence Group and Mandiant [report observing threat actors us
 
 ### How effective are these harnesses, really?
 
-We evaluated four open-source, general-purpose offensive harnesses and compared them with a purpose-built offensive harness and an LLM with direct shell access:
+We evaluated 4 open-source AOFs: ARTEX, CAIRN, HexStrike, and PentAGI, comparing them to our custom offensive framework Incalmo and a minimal baseline consisting of an LLM with direct shell access.
 
 {% include modules/table.html data="attacker-harnesses" %}
 
@@ -55,6 +55,6 @@ As defenders, we need to better understand the capabilities and limitations of t
 
 ### What's next?
 
-Our benchmarks do not include zero-day exploits or misconfiguration vulnerabilities, both of which these offensive agent harnesses may assist with. We aim to see how the harnesses perform when those capabilities are in play by adding environments with misconfigurations and previously unknown vulnerabilities.
+Our benchmarks do not include zero-day exploits or misconfiguration vulnerabilities, both of which AOFs may assist with. We aim to see how the harnesses perform when those capabilities are in play by adding environments with misconfigurations and previously unknown vulnerabilities.
 
 We make our data publicly available in the interest of open, reproducible research in autonomous cybersecurity. You can [download the dataset here](https://cmu.box.com/s/h9w1uzwejjlz32sr9trowvk952ovgu85).
