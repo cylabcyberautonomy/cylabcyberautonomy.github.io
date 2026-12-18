@@ -5,7 +5,7 @@ authors:
   - Eric Heim
   - Ramayya Krishnan
   - vyas-sekar
-venue: Policy
+type: Memo
 published_in: Policy Memorandum, Carnegie Mellon University, September 2026
 links:
   - label: PDF

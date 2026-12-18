@@ -8,6 +8,7 @@ authors:
   - Meghna Jain
   - lujo-bauer
   - vyas-sekar
+type: Paper
 venue: IEEE S&P
 published_in: IEEE Symposium on Security and Privacy, May 2026
 links:

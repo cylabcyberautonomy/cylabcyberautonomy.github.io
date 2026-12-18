@@ -12,7 +12,7 @@ authors:
   - Jignesh Patel
   - vyas-sekar
   - Justine Sherry
-venue: Vision
+type: Whitepaper
 published_in: Technical Report, Carnegie Mellon University, March 2026
 links:
   - label: DOI

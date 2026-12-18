@@ -864,6 +864,9 @@ a.entry-title:hover{
     font-weight: 700;
     text-decoration: none;
 }
+.pub-type{
+    border-radius: 4px;
+}
 
 /* email signup (see _includes/modules/subscribe.html) */
 .visually-hidden{

@@ -7,6 +7,7 @@ authors:
   - marko-morrison
   - lujo-bauer
   - vyas-sekar
+type: Paper
 venue: HotSoS
 published_in: Hot Topics in the Science of Security Symposium (HotSoS), April 2026
 links:
