@@ -102,6 +102,7 @@ html{
   --ink-dim: rgb(196, 196, 196);
   --ink-on-accent: #191919;
   --accent: #F79030;
+  --accent-2: #2DD4BF;
   --surface: #191919;
   --surface-panel: rgba(0, 0, 0, 0.45);
   /* A raised surface, for something sitting on top of the page rather than
@@ -207,6 +208,7 @@ html[data-theme="light"] {
   --ink-dim: #454545;
   --ink-on-accent: #FFFFFF;
   --accent: #C2410C;
+  --accent-2: #0F766E;
   --seq-0: #DEEBF7;
   --seq-25: #9ECAE1;
   --seq-50: #4292C6;
@@ -857,7 +859,7 @@ a.entry-title:hover{
 .venue{
     display: inline-block;
     padding: 2px 8px;
-    background-color: var(--accent-color);
+    background-color: var(--accent-2);
     color: var(--on-accent);
     font-family: var(--font-display);
     font-size: 12px;
@@ -866,6 +868,7 @@ a.entry-title:hover{
 }
 .pub-type{
     border-radius: 4px;
+    background-color: var(--accent-color);
 }
 
 /* email signup (see _includes/modules/subscribe.html) */

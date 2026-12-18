@@ -15,6 +15,10 @@
       name: Roman Belaire
       photo: /assets/img/people/roman-belaire.webp
       website: https://romanbelaire.com/
+    - id: yihao-chen
+      name: Yihao Chen
+      photo: /assets/img/people/yihao-chen.webp
+      website: https://pages.yhchen.cn/
 
 - title: Ph.D. Students
   members:

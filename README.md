@@ -42,7 +42,7 @@ front-matter fields you need.
 vyas-sekar      lujo-bauer      roman-belaire
 marko-morrison  lakshmi-adiga   lesley-zhou
 alicia-crotty   shaden-almodhy  luke-erbsen
-merlin-enriquez ella-park
+merlin-enriquez ella-park       yihao-chen
 ```
 
 ## Two things that fail quietly
