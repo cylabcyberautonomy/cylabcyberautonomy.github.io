@@ -18,14 +18,14 @@
 
 - title: Ph.D. Students
   members:
-    - id: marko-morrison
-      name: Marko Morrison
-      photo: /assets/img/people/marko-morrison.webp
-      website: https://peacock4o.github.io/
     - id: lakshmi-adiga
       name: Lakshmi Adiga
       photo: /assets/img/people/lakshmi-adiga.webp
       website: https://csd.cs.cmu.edu/people/doctoral-student/lakshmi-adiga
+    - id: marko-morrison
+      name: Marko Morrison
+      photo: /assets/img/people/marko-morrison.webp
+      website: https://peacock4o.github.io/
     - id: lesley-zhou
       name: Lesley Zhou
       photo: /assets/img/people/lesley-zhou.webp
